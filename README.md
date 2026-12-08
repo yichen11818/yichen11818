@@ -106,9 +106,9 @@ drwxr-xr-x  CSP2/                          # CS2 Server Panel [archived]
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=yichen11818&show_icons=true&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=yichen11818&show_icons=true&theme=default&hide_border=true" />
-    <img alt="yumi's GitHub Stats" height="162" src="https://github-readme-stats-fast.vercel.app/api?username=yichen11818&show_icons=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=yichen11818&show_icons=true&show=prs_merged&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=yichen11818&show_icons=true&show=prs_merged&theme=default&hide_border=true" />
+    <img alt="yumi's GitHub Stats" height="162" src="https://github-readme-stats-fast.vercel.app/api?username=yichen11818&show_icons=true&show=prs_merged&theme=tokyonight&hide_border=true" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yichen11818&theme=tokyonight&hide_border=true" />
