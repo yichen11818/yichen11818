@@ -2,19 +2,88 @@
                          _     yumi@github
   _   _ _   _ _ __ ___  (_)    ---------------------------------------------
  | | | | | | | '_ ` _ \ | |    Handle     @yichen11818
- | |_| | |_| | | | | | || |    Focus      Bots · Audio · AI Agent Skills
-  \__, |\__,_|_| |_| |_||_|    Languages  Python, Rust, TypeScript, C#, Go
+ | |_| | |_| | | | | | || |    Focus      OSS Perf · Bots · AI Agent Skills
+  \__, |\__,_|_| |_| |_||_|    Languages  Python, Rust, Go, C, TypeScript, C#
   |___/                        Stack      FastAPI, Vue 3, Vite, Docker, Linux
-                               Flagship   NeteaseTSBot (TS3/TS6 Music Bot)
-  ~/yichen11818 (main)         Blog       https://yumi1.top
-  status: building...          Joined     2022-06-26
+                               Flagship   NeteaseTSBot · PageVM
+  ~/yichen11818 (main)         OSS PRs    13 merged · 20 in review
+  status: building...          Blog       https://yumi1.top
+                               Joined     2022-06-26
 ```
 
 > 活在这珍贵的人间，太阳热烈，水波温柔。
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/oss-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/oss-light.svg" />
+    <img alt="Open Source Contributions" src="./images/oss-dark.svg" width="832" />
+  </picture>
+</p>
+
+<!-- OSS-LINKS:START -->
+<p align="center">
+  <strong>Quick PR Links:</strong>
+  <a href="https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3Ayichen11818">LightRAG</a> ·
+  <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Ayichen11818">OpenSandbox</a> ·
+  <a href="https://github.com/Anuken/Arc/pulls?q=is%3Apr+author%3Ayichen11818">Arc</a> ·
+  <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3Ayichen11818">deer-flow</a> ·
+  <a href="https://github.com/router-for-me/CLIProxyAPI/pulls?q=is%3Apr+author%3Ayichen11818">CLIProxyAPI</a> ·
+  <a href="https://github.com/QuantumNous/new-api/pulls?q=is%3Apr+author%3Ayichen11818">new-api</a> ·
+  <a href="https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3Ayichen11818">AstrBot</a> ·
+  <a href="https://github.com/Wei-Shaw/sub2api/pulls?q=is%3Apr+author%3Ayichen11818">sub2api</a> ·
+  <a href="https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3Ayichen11818">agent-desktop</a> ·
+  <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Ayichen11818">uutils/coreutils</a>
+</p>
+<!-- OSS-LINKS:END -->
+
+<div align="center">
+
+<!-- OSS-DETAILS:START -->
+<details>
+  <summary><code>$ gh pr list --author yichen11818 (13 merged, 20 open)</code></summary>
+
+#### Merged PRs
+
+| Repository | Stars | PRs | Language |
+| --- | ---: | --- | --- |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.1k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.3k | [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
+| [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 431 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
+| [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 144 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
+| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 136 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
+| [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
+| [jackqzz/foogle](https://github.com/jackqzz/foogle) | ★ 1 | [#1](https://github.com/jackqzz/foogle/pull/1) | JavaScript |
+| [Huddle-Up-Forge/webspeak-plugin](https://github.com/Huddle-Up-Forge/webspeak-plugin) | ★ 0 | [#2](https://github.com/Huddle-Up-Forge/webspeak-plugin/pull/2) | JavaScript |
+
+#### In Review PRs
+
+| Repository | Stars | PRs | Language |
+| --- | ---: | --- | --- |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.3k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 60.3k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.2k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.1k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.1k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | ★ 28.5k | [#522](https://github.com/vercel-labs/agent-desktop/pull/522) [#520](https://github.com/vercel-labs/agent-desktop/pull/520) | Rust |
+| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.3k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) | Go |
+| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.0k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
+| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.0k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
+| [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
+| [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
+| [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 125 | [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
+| [ABKAM2023/CS2ShowDamage](https://github.com/ABKAM2023/CS2ShowDamage) | ★ 20 | [#3](https://github.com/ABKAM2023/CS2ShowDamage/pull/3) | C# |
+
+</details>
+<!-- OSS-DETAILS:END -->
+
+</div>
+
 ```bash
 $ ls -la ~/projects/featured
 drwxr-xr-x  NeteaseTSBot/                  # TS3/TS6 music bot (NetEase / QQ / Bilibili)
+drwxr-xr-x  pagevm/                        # Virtual memory for LLMs in Rust (FM-Index + MCP)
 drwxr-xr-x  feiyu-acappella/               # Bilibili -> CUDA Demucs -> RVC cover + OneBot
 drwxr-xr-x  openai-image-api-skill/        # OpenAI-compatible image gen/edit skill
 drwxr-xr-x  codex-public-opinion-research/ # Chinese deep research & fact-check skill
@@ -27,6 +96,7 @@ drwxr-xr-x  CSP2/                          # CS2 Server Panel [archived]
 <p align="center">
   <a href="https://yumi1.top">Blog</a> ·
   <a href="https://github.com/yichen11818/NeteaseTSBot">NeteaseTSBot</a> ·
+  <a href="https://github.com/yichen11818/pagevm">pagevm</a> ·
   <a href="https://github.com/yichen11818/feiyu-acappella">feiyu-acappella</a> ·
   <a href="https://github.com/yichen11818/openai-image-api-skill">openai-image-api-skill</a> ·
   <a href="https://github.com/yichen11818/DeskIconToggle">DeskIconToggle</a>
