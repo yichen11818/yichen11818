@@ -6,7 +6,7 @@
   \__, |\__,_|_| |_| |_||_|    Languages  Python, Rust, Go, C, TypeScript, C#
   |___/                        Stack      FastAPI, Vue 3, Vite, Docker, Linux
                                Flagship   NeteaseTSBot · PageVM
-  ~/yichen11818 (main)         OSS PRs    13 merged · 20 in review
+  ~/yichen11818 (main)         OSS PRs    15 merged · 22 in review
   status: building...          Blog       https://yumi1.top
                                Joined     2022-06-26
 ```
@@ -26,7 +26,7 @@
   <strong>Quick PR Links:</strong>
   <a href="https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3Ayichen11818">LightRAG</a> ·
   <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Ayichen11818">OpenSandbox</a> ·
-  <a href="https://github.com/Anuken/Arc/pulls?q=is%3Apr+author%3Ayichen11818">Arc</a> ·
+  <a href="https://github.com/okxlin/appstore/pulls?q=is%3Apr+author%3Ayichen11818">appstore</a> ·
   <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3Ayichen11818">deer-flow</a> ·
   <a href="https://github.com/router-for-me/CLIProxyAPI/pulls?q=is%3Apr+author%3Ayichen11818">CLIProxyAPI</a> ·
   <a href="https://github.com/QuantumNous/new-api/pulls?q=is%3Apr+author%3Ayichen11818">new-api</a> ·
@@ -41,14 +41,15 @@
 
 <!-- OSS-DETAILS:START -->
 <details>
-  <summary><code>$ gh pr list --author yichen11818 (13 merged, 20 open)</code></summary>
+  <summary><code>$ gh pr list --author yichen11818 (15 merged, 22 open)</code></summary>
 
 #### Merged PRs
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.1k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.3k | [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.3k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
+| [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 431 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
 | [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 144 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
 | [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 136 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
@@ -63,16 +64,16 @@
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.3k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 60.3k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.2k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.1k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.1k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | ★ 28.5k | [#522](https://github.com/vercel-labs/agent-desktop/pull/522) [#520](https://github.com/vercel-labs/agent-desktop/pull/520) | Rust |
-| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.3k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) | Go |
-| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.0k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.2k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.2k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | ★ 28.6k | [#522](https://github.com/vercel-labs/agent-desktop/pull/522) [#520](https://github.com/vercel-labs/agent-desktop/pull/520) | Rust |
+| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
+| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.1k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.0k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
-| [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 125 | [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
+| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 380 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
+| [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 126 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [ABKAM2023/CS2ShowDamage](https://github.com/ABKAM2023/CS2ShowDamage) | ★ 20 | [#3](https://github.com/ABKAM2023/CS2ShowDamage/pull/3) | C# |
 
 </details>
