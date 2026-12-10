@@ -6,7 +6,7 @@
   \__, |\__,_|_| |_| |_||_|    Languages  Python, Rust, Go, C, TypeScript, C#
   |___/                        Stack      FastAPI, Vue 3, Vite, Docker, Linux
                                Flagship   NeteaseTSBot · PageVM
-  ~/yichen11818 (main)         OSS PRs    17 merged · 20 in review
+  ~/yichen11818 (main)         OSS PRs    17 merged · 19 in review
   status: building...          Blog       https://yumi1.top
                                Joined     2022-06-26
 ```
@@ -41,7 +41,7 @@
 
 <!-- OSS-DETAILS:START -->
 <details>
-  <summary><code>$ gh pr list --author yichen11818 (17 merged, 20 open)</code></summary>
+  <summary><code>$ gh pr list --author yichen11818 (17 merged, 19 open)</code></summary>
 
 #### Merged PRs
 
@@ -67,7 +67,7 @@
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.3k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.2k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.2k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | ★ 28.7k | [#522](https://github.com/vercel-labs/agent-desktop/pull/522) [#520](https://github.com/vercel-labs/agent-desktop/pull/520) | Rust |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | ★ 28.7k | [#522](https://github.com/vercel-labs/agent-desktop/pull/522) | Rust |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
 | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.1k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.0k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
