@@ -21,21 +21,25 @@ IMAGES_DIR = ROOT / "images"
 GRAPHQL_URL = "https://api.github.com/graphql"
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "yichen11818")
+MAX_FEATURED_MERGED = 2
+MAX_MERGED_TILES = 12
 MAX_OPEN_TILES = 12
 MAX_QUICK_LINKS = 10
 
 # Verified benchmark / scope highlights shown on featured merged cards when present.
 MERGED_HIGHLIGHTS: dict[str, str] = {
     "HKUDS/LightRAG": "674.5x chunker · CLI fix",
-    "opensandbox-group/OpenSandbox": "1,060x egress · 585x mem",
+    "opensandbox-group/OpenSandbox": "1,060x egress · retry fix",
     "util-linux/util-linux": "542.2x lsns index",
     "uutils/coreutils": "104.4x du -H",
     "canonical/cloud-init": "610.2x safeyaml",
     "bytedance/deer-flow": "87.7x MMR · 167x mem",
     "AstrBotDevs/AstrBot": "30x handler index",
+    "okxlin/appstore": "TSBot 1.3.0",
     "Anuken/Arc": "Win32 SDL HiDPI",
     "zhzLuke96/douyin-dl-user-js": "batch download",
     "EchoSixHIYA/WebSpeak-client-for-TeamSpeak": "TS plugin · UI",
+    "swiftly-solution/swiftlys2": "2x perf PRs",
 }
 
 FONT_MONO = (
@@ -128,7 +132,7 @@ def esc(text: Any) -> str:
 
 
 def trunc(text: str, limit: int) -> str:
-    return text if len(text) <= limit else text[: limit - 1] + "…"
+    return text if len(text) <= limit else text[: limit - 1].rstrip("-_") + "…"
 
 
 def fmt_stars(count: int) -> str:
@@ -277,11 +281,69 @@ def avatar_circle(
     return clip, body
 
 
-def _short_summary_label(g: dict[str, Any], include_owner: bool = False) -> str:
-    label = g["full"] if include_owner else g["name"]
-    label = trunc(label, 12 if not include_owner else 15)
-    cnt = f" (×{len(g['prs'])})" if len(g["prs"]) > 1 else ""
-    return f"{label} ★{fmt_stars(g['stars'])}{cnt}"
+def _tile_name(g: dict[str, Any], star_text: str) -> str:
+    max_chars = 15 if len(star_text) >= 5 else 17
+    if len(g["full"]) <= max_chars:
+        return g["full"]
+    return trunc(g["name"], max_chars)
+
+
+def _render_compact_grid(
+    mode: str,
+    prefix: str,
+    repos: list[dict[str, Any]],
+    avatars: dict[str, str],
+    t: dict[str, str],
+    pad: int,
+    width: int,
+    y_start: int,
+    row_h: int,
+    row_gap: int,
+    merged_style: bool,
+) -> tuple[list[str], list[str]]:
+    defs: list[str] = []
+    parts: list[str] = []
+    pw = (width - pad * 2 - 3 * 8) / 4
+    tile_fill = t["tile_bg_hi"] if merged_style else t["tile_bg"]
+    tile_stroke = t["purple_stroke"] if merged_style else t["tile_stroke"]
+    stroke_attr = ' stroke-opacity="0.45"' if merged_style else ""
+    ring_color = t["purple_stroke"] if merged_style else t["avatar_ring"]
+    fb_bg = t["purple_bg"] if merged_style else t["green_bg"]
+    fb_fg = t["purple"] if merged_style else t["green"]
+    sub_color = t["purple"] if merged_style else t["muted"]
+
+    for idx, g in enumerate(repos):
+        ri, ci = divmod(idx, 4)
+        px = pad + ci * (pw + 8)
+        py = y_start + ri * (row_h + row_gap)
+        clip, body = avatar_circle(
+            f"{prefix}-{mode}-{idx}",
+            g["owner"],
+            avatars,
+            px + 15,
+            py + 15.5,
+            8.8,
+            ring_color,
+            fb_bg,
+            fb_fg,
+        )
+        defs.append(clip)
+        star_text = f"★{fmt_stars(g['stars'])}"
+        name_text = _tile_name(g, star_text)
+        cnt = f" ×{len(g['prs'])}" if len(g["prs"]) > 1 else ""
+        sub = f"{g['lang'] or 'Code'}{cnt}"
+        parts.append(
+            f'<rect x="{px:.1f}" y="{py:.1f}" width="{pw:.1f}" height="{row_h}" rx="6" '
+            f'fill="{tile_fill}" stroke="{tile_stroke}"{stroke_attr}/>'
+            f"{body}"
+            f'<text x="{px + 29:.1f}" y="{py + 13.8:.1f}" font-family="{FONT_MONO}" '
+            f'font-size="9.4" font-weight="600" fill="{t["text_strong"]}">{esc(name_text)}</text>'
+            f'<text x="{px + 29:.1f}" y="{py + 24.8:.1f}" font-family="{FONT_MONO}" '
+            f'font-size="8.1" fill="{sub_color}">{esc(trunc(sub, 16))}</text>'
+            f'<text x="{px + pw - 8:.1f}" y="{py + 19.0:.1f}" text-anchor="end" '
+            f'font-family="{FONT_MONO}" font-size="8.6" font-weight="600" fill="{t["gold"]}">{esc(star_text)}</text>'
+        )
+    return defs, parts
 
 
 def build_compact_svg(
@@ -301,19 +363,29 @@ def build_compact_svg(
     unique_stars = stats["unique_stars"]
     filtered_awesome = stats["filtered_awesome"]
 
+    featured_merged = merged_repos[:MAX_FEATURED_MERGED]
+    shown_merged_grid = merged_repos[MAX_FEATURED_MERGED : MAX_FEATURED_MERGED + MAX_MERGED_TILES]
     shown_open = open_repos[:MAX_OPEN_TILES]
+
+    merged_grid_rows = (len(shown_merged_grid) + 3) // 4 if shown_merged_grid else 0
     open_rows = (len(shown_open) + 3) // 4 if shown_open else 0
 
     row_h = 31
     row_gap = 7
     y_m_hdr = 48
     y_m_card = y_m_hdr + 8
-    y_o_hdr = 126
+    y_cursor = y_m_card + (48 if featured_merged else 0)
+
+    y_m_grid = y_cursor + 8
+    if merged_grid_rows > 0:
+        y_cursor = y_m_grid + merged_grid_rows * row_h + (merged_grid_rows - 1) * row_gap
+
+    y_o_hdr = y_cursor + 22
     y_o_grid = y_o_hdr + 9
     if open_rows > 0:
         height = y_o_grid + open_rows * row_h + (open_rows - 1) * row_gap + 26
     else:
-        height = y_m_card + 48 + 30
+        height = y_cursor + 28
 
     defs = [
         f'<linearGradient id="cbg-{mode}" x1="0" y1="0" x2="0" y2="1">'
@@ -329,7 +401,7 @@ def build_compact_svg(
     o_pill_w = max(118, int(len(o_pill_txt) * 5.75 + 22))
     m_pill_w = max(112, int(len(m_pill_txt) * 5.75 + 22))
     o_pill_x = width - pad - o_pill_w
-    m_pill_x = o_pill_x - 8 - m_pill_w
+    m_pill_x = o_pill_x - 8 - m_pill_w if open_prs > 0 else width - pad - m_pill_w
 
     parts.append(
         f'<rect x="{m_pill_x}" y="8.5" width="{m_pill_w}" height="17" rx="8.5" '
@@ -345,23 +417,19 @@ def build_compact_svg(
             f'font-family="{FONT_MONO}" font-size="9" font-weight="600" fill="{t["green"]}">{esc(o_pill_txt)}</text>'
         )
 
-    # Row 1: MERGED
+    # Section 1: MERGED (2 flagship cards aligned to 4-col grid + compact 4-col grid for remaining merged repos)
     parts.append(
         f'<text x="{pad}" y="{y_m_hdr}" font-family="{FONT_MONO}" font-size="9.5" '
         f'font-weight="700" fill="{t["purple"]}">● MERGED ({merged_prs} PRs / {len(merged_repos)} repos)</text>'
     )
 
-    featured_merged = merged_repos[:2]
-    rest_merged = merged_repos[2:]
-    if rest_merged:
-        bw = 264.0
-    elif len(featured_merged) == 2:
-        bw = (width - pad * 2 - 10) / 2
+    if len(featured_merged) == 2:
+        bw = (width - pad * 2 - 8) / 2
     else:
         bw = float(width - pad * 2)
 
     for i, g in enumerate(featured_merged):
-        bx = pad + i * (bw + 10)
+        bx = pad + i * (bw + 8)
         clip, body = avatar_circle(
             f"cm-{mode}-{i}",
             g["owner"],
@@ -374,8 +442,8 @@ def build_compact_svg(
             t["purple"],
         )
         defs.append(clip)
-        display_name = g["name"] if len(g["full"]) > 22 else g["full"]
-        if len(g["prs"]) <= 2:
+        display_name = g["full"] if len(g["full"]) <= 30 else g["name"]
+        if len(g["prs"]) <= 3:
             pr_s = " ".join(f"#{p['number']}" for p in g["prs"])
         else:
             pr_s = f"{len(g['prs'])} PRs"
@@ -385,75 +453,58 @@ def build_compact_svg(
             f'fill="{t["tile_bg_hi"]}" stroke="{t["purple_stroke"]}" stroke-opacity="0.65"/>'
             f"{body}"
             f'<text x="{bx + 42:.1f}" y="{y_m_card + 19}" font-family="{FONT_MONO}" '
-            f'font-size="10.6" font-weight="700" fill="{t["text_strong"]}">{esc(trunc(display_name, 22))}</text>'
-            f'<text x="{bx + bw - 10:.1f}" y="{y_m_card + 19}" text-anchor="end" '
-            f'font-family="{FONT_MONO}" font-size="9.6" font-weight="600" fill="{t["gold"]}">★{fmt_stars(g["stars"])}</text>'
+            f'font-size="10.8" font-weight="700" fill="{t["text_strong"]}">{esc(trunc(display_name, 30))}</text>'
+            f'<text x="{bx + bw - 12:.1f}" y="{y_m_card + 19}" text-anchor="end" '
+            f'font-family="{FONT_MONO}" font-size="9.8" font-weight="600" fill="{t["gold"]}">★{fmt_stars(g["stars"])}</text>'
             f'<text x="{bx + 42:.1f}" y="{y_m_card + 36}" font-family="{FONT_MONO}" '
-            f'font-size="8.8" fill="{t["purple"]}">{esc(pr_s)}</text>'
-            f'<text x="{bx + bw - 10:.1f}" y="{y_m_card + 36}" text-anchor="end" '
-            f'font-family="{FONT_MONO}" font-size="8.5" fill="{t["tag_text"]}">{esc(trunc(hl, 26))}</text>'
+            f'font-size="8.9" fill="{t["purple"]}">{esc(pr_s)}</text>'
+            f'<text x="{bx + bw - 12:.1f}" y="{y_m_card + 36}" text-anchor="end" '
+            f'font-family="{FONT_MONO}" font-size="8.8" fill="{t["tag_text"]}">{esc(trunc(hl, 34))}</text>'
         )
 
-    if rest_merged:
-        rx = pad + len(featured_merged) * (bw + 10)
-        rw = width - pad - rx
-        line1_parts = [_short_summary_label(g, include_owner=(idx == 0 and len(g["full"]) <= 12)) for idx, g in enumerate(rest_merged[:2])]
-        line1 = trunc(" · ".join(line1_parts), 36)
-        tail = rest_merged[2:]
-        if not tail:
-            line2 = f"+{sum(len(g['prs']) for g in rest_merged)} merged PRs"
-        elif len(tail) == 1:
-            line2 = trunc(_short_summary_label(tail[0]), 36)
-        else:
-            rem = len(tail) - 1
-            line2 = trunc(f"{_short_summary_label(tail[0])} · +{rem} repo{'s' if rem > 1 else ''}", 36)
-        parts.append(
-            f'<rect x="{rx:.1f}" y="{y_m_card}" width="{rw:.1f}" height="48" rx="7" '
-            f'fill="{t["tile_bg"]}" stroke="{t["tile_stroke"]}"/>'
-            f'<text x="{rx + 12:.1f}" y="{y_m_card + 18}" font-family="{FONT_MONO}" '
-            f'font-size="8.9" fill="{t["text"]}">{esc(line1)}</text>'
-            f'<text x="{rx + 12:.1f}" y="{y_m_card + 35}" font-family="{FONT_MONO}" '
-            f'font-size="8.7" fill="{t["muted"]}">{esc(line2)}</text>'
+    if shown_merged_grid:
+        m_defs, m_parts = _render_compact_grid(
+            mode,
+            "cmg",
+            shown_merged_grid,
+            avatars,
+            t,
+            pad,
+            width,
+            y_m_grid,
+            row_h,
+            row_gap,
+            merged_style=True,
         )
+        defs.extend(m_defs)
+        parts.extend(m_parts)
 
-    # Row 2: IN REVIEW (4-col compact grid)
+    # Section 2: IN REVIEW (4-col compact grid)
     if shown_open:
         parts.append(
             f'<text x="{pad}" y="{y_o_hdr}" font-family="{FONT_MONO}" font-size="9.5" '
             f'font-weight="700" fill="{t["green"]}">○ IN REVIEW ({open_prs} open code PRs / {len(open_repos)} repos)</text>'
         )
-        pw = (width - pad * 2 - 3 * 8) / 4
-        for idx, g in enumerate(shown_open):
-            ri, ci = divmod(idx, 4)
-            px = pad + ci * (pw + 8)
-            py = y_o_grid + ri * (row_h + row_gap)
-            clip, body = avatar_circle(
-                f"co-{mode}-{idx}",
-                g["owner"],
-                avatars,
-                px + 15,
-                py + 15.5,
-                8.8,
-                t["avatar_ring"],
-                t["green_bg"],
-                t["green"],
-            )
-            defs.append(clip)
-            cnt = f" ×{len(g['prs'])}" if len(g["prs"]) > 1 else ""
-            sub = f"{g['lang'] or 'Code'}{cnt}"
-            parts.append(
-                f'<rect x="{px:.1f}" y="{py:.1f}" width="{pw:.1f}" height="{row_h}" rx="6" '
-                f'fill="{t["tile_bg"]}" stroke="{t["tile_stroke"]}"/>'
-                f"{body}"
-                f'<text x="{px + 29:.1f}" y="{py + 13.8:.1f}" font-family="{FONT_MONO}" '
-                f'font-size="9.4" font-weight="600" fill="{t["text_strong"]}">{esc(trunc(g["name"], 15))}</text>'
-                f'<text x="{px + 29:.1f}" y="{py + 24.8:.1f}" font-family="{FONT_MONO}" '
-                f'font-size="8.1" fill="{t["muted"]}">{esc(trunc(sub, 16))}</text>'
-                f'<text x="{px + pw - 8:.1f}" y="{py + 19.0:.1f}" text-anchor="end" '
-                f'font-family="{FONT_MONO}" font-size="8.6" font-weight="600" fill="{t["gold"]}">★{fmt_stars(g["stars"])}</text>'
-            )
+        o_defs, o_parts = _render_compact_grid(
+            mode,
+            "co",
+            shown_open,
+            avatars,
+            t,
+            pad,
+            width,
+            y_o_grid,
+            row_h,
+            row_gap,
+            merged_style=False,
+        )
+        defs.extend(o_defs)
+        parts.extend(o_parts)
 
     footer_notes = ["auto-updated via GitHub Actions"]
+    max_merged_shown = MAX_FEATURED_MERGED + MAX_MERGED_TILES
+    if len(merged_repos) > max_merged_shown:
+        footer_notes.append(f"top {max_merged_shown} of {len(merged_repos)} merged repos")
     if len(open_repos) > MAX_OPEN_TILES:
         footer_notes.append(f"top {MAX_OPEN_TILES} of {len(open_repos)} active repos")
     if filtered_awesome > 0:
@@ -480,7 +531,6 @@ def build_compact_svg(
         f"  {''.join(parts)}\n"
         f"</svg>\n"
     )
-
 
 def build_quick_links(
     merged_repos: list[dict[str, Any]],
@@ -599,7 +649,7 @@ def main() -> int:
         "filtered_awesome": filt_m + filt_o,
     }
 
-    avatars = download_avatars(merged_repos[:2] + open_repos[:MAX_OPEN_TILES])
+    avatars = download_avatars(merged_repos[: MAX_FEATURED_MERGED + MAX_MERGED_TILES] + open_repos[:MAX_OPEN_TILES])
 
     IMAGES_DIR.mkdir(parents=True, exist_ok=True)
     for mode in ("dark", "light"):
