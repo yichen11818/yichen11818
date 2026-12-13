@@ -47,7 +47,7 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.1k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.2k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.4k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 432 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
@@ -67,13 +67,13 @@
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 57.6k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.4k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.4k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.3k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.4k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
 | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.2k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.1k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
-| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 380 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
+| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 381 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
 | [ABKAM2023/CS2ShowDamage](https://github.com/ABKAM2023/CS2ShowDamage) | ★ 20 | [#3](https://github.com/ABKAM2023/CS2ShowDamage/pull/3) | C# |
 
 </details>
