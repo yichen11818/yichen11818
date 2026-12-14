@@ -6,7 +6,7 @@
   \__, |\__,_|_| |_| |_||_|    Languages  Python, Rust, Go, C, TypeScript, C#
   |___/                        Stack      FastAPI, Vue 3, Vite, Docker, Linux
                                Flagship   NeteaseTSBot · PageVM
-  ~/yichen11818 (main)         OSS PRs    17 merged · 19 in review
+  ~/yichen11818 (main)         OSS PRs    19 merged · 19 in review
   status: building...          Blog       https://yumi1.top
                                Joined     2022-06-26
 ```
@@ -41,7 +41,7 @@
 
 <!-- OSS-DETAILS:START -->
 <details>
-  <summary><code>$ gh pr list --author yichen11818 (17 merged, 19 open)</code></summary>
+  <summary><code>$ gh pr list --author yichen11818 (19 merged, 19 open)</code></summary>
 
 #### Merged PRs
 
@@ -51,10 +51,11 @@
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.4k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 432 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
-| [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 145 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
-| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 137 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
+| [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 146 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
+| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 138 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 126 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
+| [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 7 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
 | [jackqzz/foogle](https://github.com/jackqzz/foogle) | ★ 1 | [#1](https://github.com/jackqzz/foogle/pull/1) | JavaScript |
 | [Huddle-Up-Forge/webspeak-plugin](https://github.com/Huddle-Up-Forge/webspeak-plugin) | ★ 0 | [#2](https://github.com/Huddle-Up-Forge/webspeak-plugin/pull/2) | JavaScript |
 
@@ -63,9 +64,9 @@
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.4k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 60.6k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 60.7k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 57.6k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.4k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.5k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.4k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.4k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
