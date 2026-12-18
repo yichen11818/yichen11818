@@ -1,17 +1,20 @@
 ```text
                          _     yumi@github
-  _   _ _   _ _ __ ___  (_)    ---------------------------------------------
- | | | | | | | '_ ` _ \ | |    Handle     @yichen11818
- | |_| | |_| | | | | | || |    Focus      OSS Perf · Bots · AI Agent Skills
-  \__, |\__,_|_| |_| |_||_|    Languages  Python, Rust, Go, C, TypeScript, C#
-  |___/                        Stack      FastAPI, Vue 3, Vite, Docker, Linux
-                               Flagship   NeteaseTSBot · PageVM
+  _   _ _   _ _ __ ___  (_)    -----------------------------------------------------
+ | | | | | | | '_ ` _ \ | |    Role       CTO (E-Commerce) · Company-Wide Agent Dev
+ | |_| | |_| | | | | | || |    Focus      Risk · Reverse Eng · Automation · Black-Box
+  \__, |\__,_|_| |_| |_||_|    Building   E-Commerce Ops Agent · AI Customer Service
+  |___/                        Languages  Python, Rust, Go, C, TypeScript, C#
+                               Stack      FastAPI, Vue 3, Vite, Docker, Linux
   ~/yichen11818 (main)         OSS PRs    20 merged · 18 in review
-  status: building...          Blog       https://yumi1.top
+  status: building...          Flagship   NeteaseTSBot · PageVM
+                               Blog       https://yumi1.top
                                Joined     2022-06-26
 ```
 
 > 活在这珍贵的人间，太阳热烈，水波温柔。
+
+电商公司 **CTO**，目前负责全公司的 **AI Agent** 架构与开发，专注于 **风控 · 逆向 · 自动化 · 黑箱**；当前主力在做 **电商运营 Agent** 与 **电商客服 AI**。
 
 <p align="center">
   <picture>
