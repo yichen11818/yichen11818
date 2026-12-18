@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -28,6 +29,9 @@ MAX_QUICK_LINKS = 10
 
 # Verified benchmark / scope highlights shown on featured merged cards when present.
 MERGED_HIGHLIGHTS: dict[str, str] = {
+    "aaif-goose/goose": "5.5x RegexSet prefilter",
+    "cheaper-inference/OmniRoute": "CVE-2026-143945 Node 26",
+    "GoogleCloudPlatform/microservices-demo": "CVE-2026-143945 Node 26",
     "HKUDS/LightRAG": "674.5x chunker · CLI fix",
     "opensandbox-group/OpenSandbox": "1,060x egress · retry fix",
     "util-linux/util-linux": "542.2x lsns index",
@@ -229,17 +233,20 @@ def download_avatars(repos: list[dict[str, Any]]) -> dict[str, str]:
 
     def _fetch(item: tuple[str, str]) -> tuple[str, str]:
         login, url = item
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": f"{USERNAME}-profile-oss-card"})
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                raw = resp.read()
-                ctype = resp.headers.get("Content-Type", "image/png").split(";")[0].strip()
-                if not ctype.startswith("image/"):
-                    return login, ""
-                b64 = base64.b64encode(raw).decode("ascii")
-                return login, f"data:{ctype};base64,{b64}"
-        except (urllib.error.URLError, TimeoutError, OSError):
-            return login, ""
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": f"{USERNAME}-profile-oss-card"})
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    raw = resp.read()
+                    ctype = resp.headers.get("Content-Type", "image/png").split(";")[0].strip()
+                    if not ctype.startswith("image/"):
+                        return login, ""
+                    b64 = base64.b64encode(raw).decode("ascii")
+                    return login, f"data:{ctype};base64,{b64}"
+            except (urllib.error.URLError, TimeoutError, OSError):
+                if attempt < 2:
+                    time.sleep(0.3 * (attempt + 1))
+        return login, ""
 
     result: dict[str, str] = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -654,7 +661,7 @@ def main() -> int:
     IMAGES_DIR.mkdir(parents=True, exist_ok=True)
     for mode in ("dark", "light"):
         svg = build_compact_svg(mode, merged_repos, open_repos, avatars, stats)
-        (IMAGES_DIR / f"oss-{mode}.svg").write_text(svg, encoding="utf-8")
+        (IMAGES_DIR / f"oss-{mode}.svg").write_text(svg, encoding="utf-8", newline="\n")
 
     readme = README_PATH.read_text(encoding="utf-8")
     readme = re.sub(
@@ -665,7 +672,7 @@ def main() -> int:
     )
     readme = replace_marker(readme, "OSS-LINKS", build_quick_links(merged_repos, open_repos))
     readme = replace_marker(readme, "OSS-DETAILS", build_details_block(merged_repos, open_repos, stats))
-    README_PATH.write_text(readme, encoding="utf-8")
+    README_PATH.write_text(readme, encoding="utf-8", newline="\n")
 
     print(
         f"Updated oss-{{dark,light}}.svg & README.md | "

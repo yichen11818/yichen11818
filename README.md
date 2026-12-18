@@ -6,7 +6,7 @@
   \__, |\__,_|_| |_| |_||_|    Building   E-Commerce Ops Agent · AI Customer Service
   |___/                        Languages  Python, Rust, Go, C, TypeScript, C#
                                Stack      FastAPI, Vue 3, Vite, Docker, Linux
-  ~/yichen11818 (main)         OSS PRs    20 merged · 18 in review
+  ~/yichen11818 (main)         OSS PRs    20 merged · 20 in review
   status: building...          Flagship   NeteaseTSBot · PageVM
                                Blog       https://yumi1.top
                                Joined     2022-06-26
@@ -30,13 +30,13 @@
   <a href="https://github.com/aaif-goose/goose/pulls?q=is%3Apr+author%3Ayichen11818">goose</a> ·
   <a href="https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3Ayichen11818">LightRAG</a> ·
   <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Ayichen11818">OpenSandbox</a> ·
+  <a href="https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3Ayichen11818">OmniRoute</a> ·
   <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3Ayichen11818">deer-flow</a> ·
   <a href="https://github.com/router-for-me/CLIProxyAPI/pulls?q=is%3Apr+author%3Ayichen11818">CLIProxyAPI</a> ·
   <a href="https://github.com/QuantumNous/new-api/pulls?q=is%3Apr+author%3Ayichen11818">new-api</a> ·
   <a href="https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3Ayichen11818">AstrBot</a> ·
   <a href="https://github.com/Wei-Shaw/sub2api/pulls?q=is%3Apr+author%3Ayichen11818">sub2api</a> ·
-  <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Ayichen11818">uutils/coreutils</a> ·
-  <a href="https://github.com/basketikun/infinite-canvas/pulls?q=is%3Apr+author%3Ayichen11818">infinite-canvas</a>
+  <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Ayichen11818">uutils/coreutils</a>
 </p>
 <!-- OSS-LINKS:END -->
 
@@ -44,7 +44,7 @@
 
 <!-- OSS-DETAILS:START -->
 <details>
-  <summary><code>$ gh pr list --author yichen11818 (20 merged, 18 open)</code></summary>
+  <summary><code>$ gh pr list --author yichen11818 (20 merged, 20 open)</code></summary>
 
 #### Merged PRs
 
@@ -56,7 +56,7 @@
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 432 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
 | [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 147 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
-| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 140 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
+| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 141 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 127 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
 | [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 7 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
@@ -67,12 +67,14 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 94.8k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.6k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 60.9k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.7k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.5k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.6k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.7k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
+| [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | ★ 21.3k | [#3632](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3632) | Go |
 | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.3k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.1k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
