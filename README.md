@@ -62,7 +62,7 @@
 | [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 141 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 127 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
-| [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 7 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
+| [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 8 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
 | [jackqzz/foogle](https://github.com/jackqzz/foogle) | ★ 1 | [#1](https://github.com/jackqzz/foogle/pull/1) | JavaScript |
 | [Huddle-Up-Forge/webspeak-plugin](https://github.com/Huddle-Up-Forge/webspeak-plugin) | ★ 0 | [#2](https://github.com/Huddle-Up-Forge/webspeak-plugin/pull/2) | JavaScript |
 
