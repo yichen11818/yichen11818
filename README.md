@@ -6,7 +6,7 @@
   \__, |\__,_|_| |_| |_||_|    Building   E-Commerce Ops Agent · AI Customer Service
   |___/                        Languages  Python, Rust, Go, C, TypeScript, C#
                                Stack      FastAPI, Vue 3, Vite, Docker, Linux
-  ~/yichen11818 (main)         OSS PRs    22 merged · 18 in review
+  ~/yichen11818 (main)         OSS PRs    23 merged · 17 in review
   status: building...          Flagship   NeteaseTSBot · PageVM
                                Blog       https://yumi1.top
                                Joined     2022-06-26
@@ -36,7 +36,7 @@
   <a href="https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3Ayichen11818">AstrBot</a> ·
   <a href="https://github.com/Wei-Shaw/sub2api/pulls?q=is%3Apr+author%3Ayichen11818">sub2api</a> ·
   <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Ayichen11818">uutils/coreutils</a> ·
-  <a href="https://github.com/basketikun/infinite-canvas/pulls?q=is%3Apr+author%3Ayichen11818">infinite-canvas</a>
+  <a href="https://github.com/Tencent/BrowserSkill/pulls?q=is%3Apr+author%3Ayichen11818">BrowserSkill</a>
 </p>
 <!-- OSS-LINKS:END -->
 
@@ -44,17 +44,18 @@
 
 <!-- OSS-DETAILS:START -->
 <details>
-  <summary><code>$ gh pr list --author yichen11818 (22 merged, 18 open)</code></summary>
+  <summary><code>$ gh pr list --author yichen11818 (23 merged, 17 open)</code></summary>
 
 #### Merged PRs
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 94.9k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 95.0k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 57.9k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.2k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | ★ 21.3k | [#3632](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3632) | Go |
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.5k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
+| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.3k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 432 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
 | [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 147 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
@@ -70,16 +71,15 @@
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.6k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 60.9k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.7k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 61.0k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 53.8k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.6k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.7k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 47.8k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
-| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.3k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.2k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
-| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 381 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
+| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 380 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
 | [ABKAM2023/CS2ShowDamage](https://github.com/ABKAM2023/CS2ShowDamage) | ★ 20 | [#3](https://github.com/ABKAM2023/CS2ShowDamage/pull/3) | C# |
 
 </details>
