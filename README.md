@@ -72,7 +72,7 @@
 | --- | ---: | --- | --- |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.7k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 61.2k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.0k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.1k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.7k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.0k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
