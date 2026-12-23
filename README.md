@@ -50,7 +50,7 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 95.7k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 95.8k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 58.1k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.3k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | ★ 21.3k | [#3632](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3632) | Go |
@@ -71,7 +71,7 @@
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 86.7k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 61.1k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 61.2k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.0k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.7k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.0k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
@@ -79,7 +79,7 @@
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.2k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
-| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 381 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
+| [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 380 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
 | [ABKAM2023/CS2ShowDamage](https://github.com/ABKAM2023/CS2ShowDamage) | ★ 20 | [#3](https://github.com/ABKAM2023/CS2ShowDamage/pull/3) | C# |
 
 </details>
