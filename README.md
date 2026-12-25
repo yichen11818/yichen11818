@@ -50,16 +50,16 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 96.2k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 96.3k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 58.2k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.3k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | ★ 21.3k | [#3632](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3632) | Go |
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.6k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
-| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.4k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
+| [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.5k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 433 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
 | [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 147 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
-| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 144 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
+| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 145 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 128 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
 | [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 8 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
@@ -75,7 +75,7 @@
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.2k | [#8561](https://github.com/QuantumNous/new-api/pull/8561) [#8560](https://github.com/QuantumNous/new-api/pull/8560) [#8559](https://github.com/QuantumNous/new-api/pull/8559) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 48.8k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.1k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
-| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.5k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
+| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.6k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.2k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
