@@ -50,7 +50,7 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 96.4k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 96.5k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 58.2k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.3k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | ★ 21.3k | [#3632](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3632) | Go |
