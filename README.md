@@ -50,7 +50,7 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 96.9k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 97.0k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 58.3k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.3k | [#8560](https://github.com/QuantumNous/new-api/pull/8560) | Go |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.2k | [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) | Go |
@@ -60,11 +60,11 @@
 | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.5k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 433 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
+| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 147 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 147 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
-| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 145 | [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 128 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
-| [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 8 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
+| [Dr1mH4X/TeamSpeakClaw](https://github.com/Dr1mH4X/TeamSpeakClaw) | ★ 9 | [#117](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/117) [#116](https://github.com/Dr1mH4X/TeamSpeakClaw/pull/116) | Rust |
 | [jackqzz/foogle](https://github.com/jackqzz/foogle) | ★ 1 | [#1](https://github.com/jackqzz/foogle/pull/1) | JavaScript |
 | [Huddle-Up-Forge/webspeak-plugin](https://github.com/Huddle-Up-Forge/webspeak-plugin) | ★ 0 | [#2](https://github.com/Huddle-Up-Forge/webspeak-plugin/pull/2) | JavaScript |
 
@@ -80,7 +80,7 @@
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.3k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ★ 981 | [#169](https://github.com/yushui2022/Moltskin-Browser/pull/169) [#168](https://github.com/yushui2022/Moltskin-Browser/pull/168) | Python |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ★ 1.1k | [#169](https://github.com/yushui2022/Moltskin-Browser/pull/169) [#168](https://github.com/yushui2022/Moltskin-Browser/pull/168) | Python |
 | [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 380 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
 | [ABKAM2023/CS2ShowDamage](https://github.com/ABKAM2023/CS2ShowDamage) | ★ 20 | [#3](https://github.com/ABKAM2023/CS2ShowDamage/pull/3) | C# |
 
