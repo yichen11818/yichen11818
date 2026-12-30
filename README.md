@@ -6,7 +6,7 @@
   \__, |\__,_|_| |_| |_||_|    Building   E-Commerce Ops Agent · AI Customer Service
   |___/                        Languages  Python, Rust, Go, C, TypeScript, C#
                                Stack      FastAPI, Vue 3, Vite, Docker, Linux
-  ~/yichen11818 (main)         OSS PRs    29 merged · 12 in review
+  ~/yichen11818 (main)         OSS PRs    30 merged · 11 in review
   status: building...          Flagship   NeteaseTSBot · PageVM
                                Blog       https://yumi1.top
                                Joined     2022-06-26
@@ -44,22 +44,23 @@
 
 <!-- OSS-DETAILS:START -->
 <details>
-  <summary><code>$ gh pr list --author yichen11818 (29 merged, 12 open)</code></summary>
+  <summary><code>$ gh pr list --author yichen11818 (30 merged, 11 open)</code></summary>
 
 #### Merged PRs
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 97.7k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 97.8k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 58.4k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.4k | [#8560](https://github.com/QuantumNous/new-api/pull/8560) | Go |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.3k | [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) | Go |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.4k | [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) | Go |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★ 41.4k | [#5028](https://github.com/HKUDS/LightRAG/pull/5028) [#4977](https://github.com/HKUDS/LightRAG/pull/4977) | Python |
+| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.6k | [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | ★ 21.3k | [#3632](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3632) | Go |
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.7k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
 | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.6k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.3k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ★ 2.1k | [#169](https://github.com/yushui2022/Moltskin-Browser/pull/169) [#168](https://github.com/yushui2022/Moltskin-Browser/pull/168) | Python |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ★ 2.4k | [#169](https://github.com/yushui2022/Moltskin-Browser/pull/169) [#168](https://github.com/yushui2022/Moltskin-Browser/pull/168) | Python |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 433 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
 | [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 149 | [#89](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/89) [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
@@ -74,11 +75,11 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 87.4k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 87.6k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 61.5k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 49.0k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.3k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
-| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.6k | [#17334](https://github.com/uutils/coreutils/pull/17334) [#17299](https://github.com/uutils/coreutils/pull/17299) | Rust |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.4k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
+| [uutils/coreutils](https://github.com/uutils/coreutils) | ★ 24.6k | [#17334](https://github.com/uutils/coreutils/pull/17334) | Rust |
 | [canonical/cloud-init](https://github.com/canonical/cloud-init) | ★ 3.9k | [#7334](https://github.com/canonical/cloud-init/pull/7334) | Python |
 | [util-linux/util-linux](https://github.com/util-linux/util-linux) | ★ 3.3k | [#4831](https://github.com/util-linux/util-linux/pull/4831) | C |
 | [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) | ★ 380 | [#1209](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1209) | Shell |
