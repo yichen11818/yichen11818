@@ -50,7 +50,7 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 98.2k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 98.4k | [#23318](https://github.com/cheaper-inference/OmniRoute/pull/23318) | TypeScript |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | ★ 58.4k | [#14202](https://github.com/aaif-goose/goose/pull/14202) | Rust |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ★ 54.5k | [#8560](https://github.com/QuantumNous/new-api/pull/8560) | Go |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.4k | [#9301](https://github.com/Wei-Shaw/sub2api/pull/9301) | Go |
@@ -60,10 +60,10 @@
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ★ 18.7k | [#3491](https://github.com/opensandbox-group/OpenSandbox/pull/3491) [#3419](https://github.com/opensandbox-group/OpenSandbox/pull/3419) | Go |
 | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ★ 11.6k | [#329](https://github.com/basketikun/infinite-canvas/pull/329) | TypeScript |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ★ 11.3k | [#879](https://github.com/Tencent/BrowserSkill/pull/879) | TypeScript |
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ★ 2.9k | [#169](https://github.com/yushui2022/Moltskin-Browser/pull/169) [#168](https://github.com/yushui2022/Moltskin-Browser/pull/168) | Python |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ★ 3.2k | [#169](https://github.com/yushui2022/Moltskin-Browser/pull/169) [#168](https://github.com/yushui2022/Moltskin-Browser/pull/168) | Python |
 | [okxlin/appstore](https://github.com/okxlin/appstore) | ★ 1.1k | [#10088](https://github.com/okxlin/appstore/pull/10088) | Shell |
 | [Anuken/Arc](https://github.com/Anuken/Arc) | ★ 433 | [#199](https://github.com/Anuken/Arc/pull/199) | Java |
-| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 151 | [#89](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/89) [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
+| [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak) | ★ 153 | [#89](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/89) [#67](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/67) [#51](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/51) [#25](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak/pull/25) | TypeScript |
 | [zhzLuke96/douyin-dl-user-js](https://github.com/zhzLuke96/douyin-dl-user-js) | ★ 147 | [#49](https://github.com/zhzLuke96/douyin-dl-user-js/pull/49) | TypeScript |
 | [swiftly-solution/swiftlys2](https://github.com/swiftly-solution/swiftlys2) | ★ 128 | [#432](https://github.com/swiftly-solution/swiftlys2/pull/432) [#431](https://github.com/swiftly-solution/swiftlys2/pull/431) | C# |
 | [CSSharp-CN/cssharp-docs-content](https://github.com/CSSharp-CN/cssharp-docs-content) | ★ 13 | [#9](https://github.com/CSSharp-CN/cssharp-docs-content/pull/9) [#7](https://github.com/CSSharp-CN/cssharp-docs-content/pull/7) [#2](https://github.com/CSSharp-CN/cssharp-docs-content/pull/2) | MDX |
@@ -75,7 +75,7 @@
 
 | Repository | Stars | PRs | Language |
 | --- | ---: | --- | --- |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 87.9k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★ 88.2k | [#9012](https://github.com/bytedance/deer-flow/pull/9012) | Python |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ★ 61.6k | [#8859](https://github.com/router-for-me/CLIProxyAPI/pull/8859) [#8858](https://github.com/router-for-me/CLIProxyAPI/pull/8858) | Go |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | ★ 49.0k | [#11707](https://github.com/AstrBotDevs/AstrBot/pull/11707) | Python |
 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | ★ 48.4k | [#9302](https://github.com/Wei-Shaw/sub2api/pull/9302) [#9300](https://github.com/Wei-Shaw/sub2api/pull/9300) | Go |
